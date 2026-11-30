@@ -1,13 +1,13 @@
 {% set name = "PartSeg" %}
-{% set version = "0.17.0" %}
+{% set version = "0.17.1" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0]|lower }}/{{ name|lower }}/{{ name|lower }}-{{ version }}.tar.gz
-  sha256: a90cb48b182caff020f08119bec76b2c6416ecd897c6eeb63c33d736abc93b4c
+  url: https://files.pythonhosted.org/packages/source/{{ name[0]|lower }}/{{ name|lower }}/{{ name|lower }}-{{ version }}.tar.gz
+  sha256: d5811313756a69e634080833dea51ada1cb5ddb9ab311bae7226af51b5c1dca8
 
 build:
   noarch: python
