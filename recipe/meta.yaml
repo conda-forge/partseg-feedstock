@@ -80,6 +80,8 @@ test:
   requires:
     - python {{ python_min }}
     - pip
+    # Qt binding is not a run dependency (same as napari), but the CLI needs one
+    - pyqt6
 
 about:
   home: https://4dnucleome.cent.uw.edu.pl/PartSeg/
