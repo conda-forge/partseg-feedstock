@@ -40,7 +40,7 @@ requirements:
     - openpyxl >=3.0.7
     - packaging >=22.0
     - pandas >=1.4.0
-    - partsegcore-compiled-backend >=0.13.11
+    - partsegcore-compiled-backend >=0.13.11,<0.16.0
     - partsegdata ==0.10.0
     - platformdirs >=4.3.0
     - psygnal >=0.10.0
@@ -48,12 +48,12 @@ requirements:
     - pygments >=2.12.0
     - python >={{ python_min }}
     - qtawesome >=1.2.1
-    - qtconsole >=4.7.7
+    - qtconsole-base >=4.7.7
     - qtpy >=2.3.1
     - requests >=2.25.0
     - scipy >=1.10.1
     - sentry-sdk >=2.4.0
-    - simpleitk >=2.1.0
+    - simpleitk >=2.2.0
     - six >=1.11.0
     - superqt >=0.7.7
     - sympy >=1.10
@@ -62,6 +62,11 @@ requirements:
     - vispy >=0.15.2
     - xlrd >=1.1.0
     - xlsxwriter >=2.0.0
+  run_constrained:
+    - pyqt >=5.12.3,!=5.15.0
+    - pyside2 >=5.12.3,!=5.15.0
+    # 6.12.0: refcount bug aborts Python <3.12 (no immortal objects, PEP 683)
+    - pyside6 !=6.4.3,!=6.5.0,!=6.5.1,!=6.5.1.1,!=6.5.2,!=6.12.0
 
 test:
   imports:
